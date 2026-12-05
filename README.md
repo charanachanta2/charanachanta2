@@ -4,7 +4,10 @@
 
 **Developer · AI/ML Builder · Full-Stack Engineer**
 
-<img src="./portrait.svg" width="330" alt="Dot portrait of Charan Achanta"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./portrait-dark.png">
+  <img src="./portrait.png" width="330" alt="Dot portrait of Charan Achanta"/>
+</picture>
 
 [github](https://github.com/charanachanta2) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/charan-achanta)
 
