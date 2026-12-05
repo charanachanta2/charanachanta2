@@ -3,7 +3,7 @@
 Run locally:  GH_TOKEN=xxxx python scripts/update_contributions.py"""
 import os, json, sys, pathlib, urllib.request, datetime as dt
 USER = os.environ.get("GH_USER", "charanachanta2")
-OUT = pathlib.Path(__file__).resolve().parent.parent / "contributions.svg"
+OUT = pathlib.Path(__file__).resolve().parent / "contributions.svg"
 Q = """query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions
 weeks{contributionDays{date contributionCount}}}}}}"""
 
