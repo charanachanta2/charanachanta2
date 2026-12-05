@@ -2,7 +2,7 @@
 Needs env GH_TOKEN. Run locally: GH_TOKEN=xxxx python scripts/update_langs.py"""
 import os, json, pathlib, urllib.request
 USER = os.environ.get("GH_USER", "charanachanta2")
-OUT = pathlib.Path(__file__).resolve().parent.parent / "langs.svg"
+OUT = pathlib.Path(__file__).resolve().parent / "langs.svg"
 def api(path):
     req = urllib.request.Request("https://api.github.com" + path, headers={"Authorization": "bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"})
     return json.load(urllib.request.urlopen(req))
