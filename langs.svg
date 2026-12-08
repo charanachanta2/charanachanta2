@@ -2,17 +2,17 @@
 <style>text{font:13px ui-monospace,SFMono-Regular,Menlo,monospace;fill:#24292f}.m{fill:#6e7781}@media(prefers-color-scheme:dark){text{fill:#e6edf3}.m{fill:#8b949e}}</style>
 <text x="0" y="20" style="font-weight:700;font-size:15px">top languages</text><text class="m" x="0" y="36" style="font-size:11px">by bytes of code, own repos</text>
 <clipPath id="c"><rect x="0" y="46" width="620" height="10" rx="5"/></clipPath><g clip-path="url(#c)">
-<rect x="0.0" y="46" width="269.8" height="10" fill="#2f4bff"/>
-<rect x="269.3" y="46" width="195.7" height="10" fill="#5b73ff"/>
-<rect x="464.5" y="46" width="74.8" height="10" fill="#8a9bff"/>
-<rect x="538.8" y="46" width="65.3" height="10" fill="#b0bcff"/>
-<rect x="603.6" y="46" width="16.6" height="10" fill="#cfd6ff"/>
+<rect x="0.0" y="46" width="287.7" height="10" fill="#2f4bff"/>
+<rect x="287.2" y="46" width="173.5" height="10" fill="#5b73ff"/>
+<rect x="460.2" y="46" width="83.8" height="10" fill="#8a9bff"/>
+<rect x="543.4" y="46" width="61.0" height="10" fill="#b0bcff"/>
+<rect x="604.0" y="46" width="16.3" height="10" fill="#cfd6ff"/>
 <rect x="619.7" y="46" width="0.8" height="10" fill="#e4e8ff"/>
 </g>
-<circle cx="5" cy="76" r="5" fill="#2f4bff"/><text x="18" y="80">HTML</text><text class="m" x="200" y="80">43.4%</text>
-<circle cx="315" cy="76" r="5" fill="#5b73ff"/><text x="328" y="80">Python</text><text class="m" x="510" y="80">31.5%</text>
-<circle cx="5" cy="100" r="5" fill="#8a9bff"/><text x="18" y="104">TypeScript</text><text class="m" x="200" y="104">12.0%</text>
-<circle cx="315" cy="100" r="5" fill="#b0bcff"/><text x="328" y="104">JavaScript</text><text class="m" x="510" y="104">10.5%</text>
-<circle cx="5" cy="124" r="5" fill="#cfd6ff"/><text x="18" y="128">CSS</text><text class="m" x="200" y="128">2.6%</text>
+<circle cx="5" cy="76" r="5" fill="#2f4bff"/><text x="18" y="80">HTML</text><text class="m" x="200" y="80">46.3%</text>
+<circle cx="315" cy="76" r="5" fill="#5b73ff"/><text x="328" y="80">Python</text><text class="m" x="510" y="80">27.9%</text>
+<circle cx="5" cy="100" r="5" fill="#8a9bff"/><text x="18" y="104">TypeScript</text><text class="m" x="200" y="104">13.4%</text>
+<circle cx="315" cy="100" r="5" fill="#b0bcff"/><text x="328" y="104">JavaScript</text><text class="m" x="510" y="104">9.8%</text>
+<circle cx="5" cy="124" r="5" fill="#cfd6ff"/><text x="18" y="128">CSS</text><text class="m" x="200" y="128">2.5%</text>
 <circle cx="315" cy="124" r="5" fill="#e4e8ff"/><text x="328" y="128">C</text><text class="m" x="510" y="128">0.0%</text>
 </svg>
